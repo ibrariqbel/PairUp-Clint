@@ -1,0 +1,308 @@
+/* ===================================
+   Button Component Styles
+   "Dil Ka Rishta" Inspired Design
+   =================================== */
+
+.btn {
+  font-family: var(--font-body);
+  font-weight: var(--weight-semibold);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: var(--transition-base);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  text-align: center;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(139, 21, 56, 0.2);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Button Variants */
+
+/* Primary Button - Maroon */
+.btn-primary {
+  background: var(--primary-maroon);
+  color: var(--text-white);
+  box-shadow: 0 4px 12px rgba(139, 21, 56, 0.2);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 21, 56, 0.3);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(139, 21, 56, 0.2);
+}
+
+/* Secondary Button - Outlined */
+.btn-secondary {
+  background: transparent;
+  color: var(--primary-maroon);
+  border: 2px solid var(--primary-maroon);
+  box-shadow: none;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--primary-maroon);
+  color: var(--text-white);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 21, 56, 0.2);
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Tertiary Button - Light */
+.btn-tertiary {
+  background: var(--secondary-pink);
+  color: var(--primary-maroon);
+  box-shadow: none;
+}
+
+.btn-tertiary:hover:not(:disabled) {
+  background: var(--secondary-rose);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 21, 56, 0.1);
+}
+
+/* White Button */
+.btn-white {
+  background: var(--bg-white);
+  color: var(--primary-maroon);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-white:hover:not(:disabled) {
+  background: var(--bg-cream);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Gradient Button */
+.btn-gradient {
+  background: var(--primary-gradient);
+  color: var(--text-white);
+  box-shadow: 0 4px 12px rgba(139, 21, 56, 0.3);
+}
+
+.btn-gradient:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 21, 56, 0.4);
+}
+
+/* Success Button */
+.btn-success {
+  background: var(--accent-green);
+  color: var(--text-white);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.2);
+}
+
+.btn-success:hover:not(:disabled) {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.3);
+}
+
+/* Danger Button */
+.btn-danger {
+  background: var(--accent-red);
+  color: var(--text-white);
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.2);
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(220, 53, 69, 0.3);
+}
+
+/* Link Button */
+.btn-link {
+  background: transparent;
+  color: var(--primary-maroon);
+  box-shadow: none;
+  text-decoration: underline;
+  border-radius: 0;
+}
+
+.btn-link:hover:not(:disabled) {
+  color: var(--primary-dark);
+  transform: none;
+  text-decoration: none;
+}
+
+/* Button Sizes */
+
+/* Small Button */
+.btn-small {
+  padding: 8px 20px;
+  font-size: var(--font-sm);
+  border-radius: 20px;
+}
+
+/* Medium Button (Default) */
+.btn-medium {
+  padding: 12px 30px;
+  font-size: var(--font-base);
+  border-radius: 25px;
+}
+
+/* Large Button */
+.btn-large {
+  padding: 15px 50px;
+  font-size: var(--font-lg);
+  border-radius: 30px;
+}
+
+/* Extra Large Button */
+.btn-xlarge {
+  padding: 18px 60px;
+  font-size: var(--font-xl);
+  border-radius: 35px;
+}
+
+/* Full Width Button */
+.btn-full-width {
+  width: 100%;
+  display: flex;
+}
+
+/* Button Icon */
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+}
+
+.btn-text {
+  display: inline-block;
+}
+
+/* Icon Only Button */
+.btn-icon-only {
+  padding: 12px;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+}
+
+.btn-icon-only.btn-small {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+}
+
+.btn-icon-only.btn-large {
+  width: 56px;
+  height: 56px;
+  padding: 16px;
+}
+
+/* Button Group */
+.btn-group {
+  display: inline-flex;
+  gap: var(--spacing-sm);
+}
+
+.btn-group .btn {
+  margin: 0;
+}
+
+/* Loading State */
+.btn-loading {
+  position: relative;
+  color: transparent;
+  pointer-events: none;
+}
+
+.btn-loading::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  top: 50%;
+  left: 50%;
+  margin-left: -8px;
+  margin-top: -8px;
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: btn-spin 0.6s linear infinite;
+}
+
+@keyframes btn-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Ripple Effect */
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition:
+    width 0.6s,
+    height 0.6s;
+}
+
+.btn:active:not(:disabled)::before {
+  width: 300px;
+  height: 300px;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+  .btn-large {
+    padding: 12px 40px;
+    font-size: var(--font-base);
+  }
+
+  .btn-xlarge {
+    padding: 15px 50px;
+    font-size: var(--font-lg);
+  }
+
+  .btn-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-group .btn {
+    width: 100%;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .btn {
+    display: none;
+  }
+}
